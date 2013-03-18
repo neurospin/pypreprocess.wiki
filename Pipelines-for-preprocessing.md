@@ -1,6 +1,6 @@
 We have put in place two main pipelines for preprocessing: the *standard* pipeline, and the *DARTEL*-based pipeline. In the end of either method, each subject's EPI data has been corrected for artefacts, and placed into the same reference space (MNI).
 
-The default pipeline used (when you invoke the `do_subjects_preproc(..)` API of [nipype_preproc_spm_utils.py](https://github.com/neurospin/pypreprocess/blob/master/nipype_preproc_spm_utils.py)) is the standard one, except `do_dartel=True` is explicitly passes in the function call to `do_subject_preproc`.
+When you invoke the `do_subjects_preproc(..)` API of [nipype_preproc_spm_utils.py](https://github.com/neurospin/pypreprocess/blob/master/nipype_preproc_spm_utils.py) to preprocess a dataset (group of subjects), the default pipeline used is the standard one, except `do_dartel=True` is explicitly passes in the function call to `do_subject_preproc`.
 
 Standard pipeline
 -----------------
@@ -8,7 +8,7 @@ For each subject, the following preprocessing steps are undergone:
 * Motion correction us done so as to correct for subject's head motion during the acquisition.
 * The subject's anatomical image is coregistered against their fMRI images (precisely, to the mean thereof). Coregistration is important as it allows deformations of the anatomy to be directly applicable to the fMRI, or for ROIs to be defined on the anatomy.
 * Tissue Segmentation is then employed to segment the anatomical image into GM, WM, and CSF compartments by using TPMs (Tissue Probability Maps) as priors.
-The segmented anatomical image are then warped into the MNI template space by applying the deformations learned during segmentation. The same deformations have been applied to the fMRI images.
+* The segmented anatomical image are then warped into the MNI template space by applying the deformations learned during segmentation. The same deformations have been applied to the fMRI images.
 
 DARTEL pipeline
 ---------------
