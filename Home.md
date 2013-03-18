@@ -8,9 +8,6 @@ nipype's SPM and FSL interfaces. It also contains utilities for automatic
 QA like registration checks (using nipy.labs), and template-based html report
 generation using (tempita, jquery, and home-grown css).
 
-Check out the wiki at https://github.com/neurospin/pypreprocess/wiki.
-
-
 REQUIREMENTS
 ============
 First of all, you will need to have the following (standard) tools 
