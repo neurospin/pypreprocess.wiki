@@ -1,6 +1,6 @@
 We have put in place two main pipelines for preprocessing: the *standard* pipeline, and the *DARTEL*-based pipeline. In the end of either method, each subject's EPI data has been corrected for artefacts, and placed into the same reference space (MNI).
 
-When you invoke the `do_subjects_preproc(..)` API of [nipype_preproc_spm_utils.py](https://github.com/neurospin/pypreprocess/blob/master/nipype_preproc_spm_utils.py) to preprocess a dataset (group of subjects), the default pipeline used is the standard one, except `do_dartel=True` is explicitly passes in the function call to `do_subject_preproc`.
+When you invoke the `do_subjects_preproc(..)` API of [nipype_preproc_spm_utils.py](https://github.com/neurospin/pypreprocess/blob/master/nipype_preproc_spm_utils.py) to preprocess a dataset (group of subjects), the default pipeline used is the standard one; passing the option `do_dartel=True` forces the DARTEL-based pipeline to be used.
 
 Standard pipeline
 -----------------
