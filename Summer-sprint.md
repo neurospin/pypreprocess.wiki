@@ -8,5 +8,5 @@ Duration
 
 Participation
 -------------
-**Elvis:** General code cleanup: killing bugs, CI configuration, MB slice-timing
+**Elvis:** General code cleanup: killing bugs, CI configuration, MB slice-timing correction
  
