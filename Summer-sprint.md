@@ -10,3 +10,7 @@ Participation
 -------------
 **Elvis:** General code cleanup: killing bugs; CI configuration; automatic distortion-correction using FSL's topup tool; MB slice-timing correction
  
+**Mehdi:** SPM12 compatibility. Add an example on a single preprocessing step (e.g.:segmentation) with SPM. Example folder cleaning. Circle CI configuration. Code Cleaning.
+
+
+
