@@ -12,5 +12,7 @@ Participation
  
 * **Mehdi:** SPM12 compatibility. Add an example on a single preprocessing step (e.g.:segmentation) with SPM. Example folder cleaning. Circle CI configuration. Code Cleaning.
 
+* **Alexandre:** Will be there. Can answer to nilearn related questions. Can review some code. No time to address issues, sorry for that.
+
 
 
