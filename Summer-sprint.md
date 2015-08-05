@@ -4,7 +4,7 @@ The idea is to close a number of [issues](https://github.com/neurospin/pypreproc
 
 Date and Venue
 --------------
-**Thurday August 6th** and **Friday August 7th** @ Neurospin.
+**Thursday August 6th** and **Friday August 7th** as from 09h00, at Room 185, Neurospin.
 
 Participation
 -------------
