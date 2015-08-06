@@ -8,13 +8,13 @@ Date and Venue
 
 Participation
 -------------
-* **Elvis:** General code cleanup: killing bugs; CI configuration; automatic distortion-correction using FSL's topup tool; MB slice-timing correction
+* **Elvis:** General code cleanup: killing bugs; help-desk; automatic distortion-correction using FSL's topup tool
  
 * **Mehdi:** SPM12 compatibility. Add an example on a single preprocessing step (e.g.:segmentation) with SPM. Example folder cleaning. Circle CI configuration. Code Cleaning.
 
 * **Alexandre:** Will be there. Can answer to nilearn related questions. Can review some code. No time to address issues, sorry for that.
 
-* **Loic:** Circle-ci (issue #120) and py3 compat (issue #128) ?
+* **Loic:** circle-ci (issue #120) and py3 compat (issue #128) ?
 
 * **Anna Luisa:**
 
