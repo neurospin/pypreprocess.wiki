@@ -14,7 +14,7 @@ Participation
 
 * **Alexandre:** Will be there. Can answer to nilearn related questions. Can review some code. No time to address issues, sorry for that.
 
-* **Loic:** circle-ci (issue #120) and py3 compat (issue #128) ?
+* **Loic:** circle-ci (issue #120)
 
 * **Anna Luisa:**
 
@@ -26,6 +26,7 @@ Participation
 
 * **Martin:**
 
-* **Danilo:**
+* **Danilo:** py3 compat (issue #128)
+
 
 
