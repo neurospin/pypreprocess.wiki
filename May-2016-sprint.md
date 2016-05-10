@@ -15,4 +15,4 @@ Participation
 -------------
 * **Elvis:** automatic distortion-correction using FSL's topup tool; SPM12 integration / validation, STC integration / validation
  
-
+* **Mehdi:** addressing issues (caching, output compression, ..) 
