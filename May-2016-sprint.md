@@ -9,7 +9,7 @@ See complete list of issues <a href="https://github.com/neurospin/pypreprocess/i
 
 Date and Venue
 --------------
-**Friday May 27 2016** at **9am**, at Room 183 (or 185, to be confirmed), Neurospin.
+**Friday May 27 2016** at **9am**, at Room **185**, Neurospin.
 
 Participation
 -------------
